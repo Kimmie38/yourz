@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[8450,a=>{var b=a.i(4823),c=a.i(6173);a.s(["default",0,function(){return(0,b.jsx)(c.default,{})}])},63436,a=>{let b=(0,a.i(32234).registerClientReference)(function(){throw Error("Attempted to call the default export of [project]/components/Birthday.jsx from the server, but it's on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/components/Birthday.jsx","default");a.s(["default",0,b])},6173,a=>{var b=a.i(63436);a.n(b)}]})(),73791,function(a){a.n(a.i(8450))}];
+
+//# sourceMappingURL=_0un6tynf5qdev._.js.map
