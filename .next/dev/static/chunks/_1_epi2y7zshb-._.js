@@ -911,7 +911,7 @@ function Birthday() {
                     __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$config$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CONFIG"].photos.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$5$2e$1_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$5$2e$1_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                children: "Us, in pictures"
+                                children: "You, in pictures"
                             }, void 0, false, {
                                 fileName: "[project]/components/Birthday.jsx",
                                 lineNumber: 221,
@@ -1160,11 +1160,20 @@ function Birthday() {
                             lineNumber: 258,
                             columnNumber: 11
                         }, this),
+                        modal?.img && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$5$2e$1_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                            className: "secret-image",
+                            src: modal.img,
+                            alt: "A special memory"
+                        }, void 0, false, {
+                            fileName: "[project]/components/Birthday.jsx",
+                            lineNumber: 259,
+                            columnNumber: 26
+                        }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$5$2e$1_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             children: modal?.t
                         }, void 0, false, {
                             fileName: "[project]/components/Birthday.jsx",
-                            lineNumber: 259,
+                            lineNumber: 260,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$5$2e$1_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1173,7 +1182,7 @@ function Birthday() {
                             children: "Close"
                         }, void 0, false, {
                             fileName: "[project]/components/Birthday.jsx",
-                            lineNumber: 260,
+                            lineNumber: 261,
                             columnNumber: 11
                         }, this)
                     ]
@@ -1193,7 +1202,7 @@ function Birthday() {
                 children: toast.t
             }, void 0, false, {
                 fileName: "[project]/components/Birthday.jsx",
-                lineNumber: 264,
+                lineNumber: 265,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$5$2e$1_react$2d$dom$40$19$2e$3$2e$1_react$40$19$2e$3$2e$1_$5f$react$40$19$2e$3$2e$1$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("audio", {
@@ -1209,7 +1218,7 @@ function Birthday() {
                 }
             }, void 0, false, {
                 fileName: "[project]/components/Birthday.jsx",
-                lineNumber: 266,
+                lineNumber: 267,
                 columnNumber: 7
             }, this)
         ]
@@ -1241,7 +1250,7 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
 ]);
 const CONFIG = {
     her: "My Love",
-    from: "Your Name",
+    from: "Your Baby, Your Love, Your Munchkin & Your Cheeky Baby",
     passwords: [
         "paris",
         "paris mini tee",
@@ -1259,19 +1268,19 @@ const CONFIG = {
     songs: [
         {
             title: "Perfect – Ed Sheeran",
-            file: "songs/perfect.mp3"
+            file: "/songs/Ed Sheeran - Perfect (Official Music Video).mp3"
         },
         {
-            title: "I Can't Treat You Better – Shawn Mendes",
-            file: "songs/i-can-treat-you-better.mp3"
+            title: "Treat You Better – Shawn Mendes",
+            file: "/songs/Shawn_Mendes_-_Treat_You_Better_M_s_(mp3.pm).mp3"
         },
         {
             title: "Marry You – Bruno Mars",
-            file: "songs/marry-you.mp3"
+            file: "/songs/Bruno Mars - Marry You (Official Lyric Video).mp3"
         },
         {
             title: "Just the Way You Are – Bruno Mars",
-            file: "songs/just-the-way-you-are.mp3"
+            file: "/songs/Bruno_Mars___Just_The_Way_You_Are_Bruno_Mars_Naijapals.mp3"
         }
     ],
     // gift pop-ups (emoji + message). Add or remove freely.
@@ -1318,11 +1327,57 @@ const CONFIG = {
         "mine": {
             e: "🔐",
             t: "You hold the key to my heart. Always have."
+        },
+        "letter": {
+            e: "💌",
+            t: "This one is my final surprise for you.",
+            img: "/photos/WhatsApp Image 2026-12-08 at 17.40.31.jpeg"
         }
     },
-    secretHints: "Try: forever · kiss · firstdate · mine",
+    secretHints: "Try: forever · kiss · firstdate · mine · letter",
     // photos in /photos (optional). Leave [] to hide the gallery.
-    photos: [],
+    photos: [
+        {
+            src: "/photos/WhatsApp Image 2026-12-07 at 23.43.30.jpeg",
+            cap: "My favourite picture of you"
+        },
+        {
+            src: "/photos/WhatsApp Image 2026-12-07 at 23.43.31.jpeg",
+            cap: "So effortlessly beautiful"
+        },
+        {
+            src: "/photos/WhatsApp Image 2026-12-07 at 23.43.31 (1).jpeg",
+            cap: "My beautiful girl"
+        },
+        {
+            src: "/photos/WhatsApp Image 2026-12-07 at 23.43.31 (2).jpeg",
+            cap: "That smile of yours"
+        },
+        {
+            src: "/photos/WhatsApp Image 2026-12-08 at 17.56.26.jpeg",
+            cap: "A moment worth keeping"
+        },
+        {
+            src: "/photos/WhatsApp Image 2026-12-08 at 17.56.27.jpeg",
+            cap: "Every angle is your best angle"
+        },
+        {
+            src: "/photos/WhatsApp Image 2026-12-08 at 17.56.27 (1).jpeg",
+            cap: "My cutest munchkin"
+        },
+        {
+            src: "/photos/WhatsApp Image 2026-12-08 at 17.56.27 (2).jpeg",
+            cap: "Still thinking about this smile"
+        },
+        {
+            src: "/photos/WhatsApp Image 2026-12-08 at 17.56.27 (3).jpeg",
+            cap: "Looking beautiful as always"
+        },
+        {
+            src: "/photos/WhatsApp Image 2026-12-08 at 17.56.28.jpeg",
+            cap: "A picture I will never forget"
+        }
+    ],
     letter: "My love,<br><br>Happy Birthday. I wanted to give you something you could keep on your phone and open whenever you need to remember how loved you are.<br><br>Thank you for being you. I love you more every day.",
     popToasts: [
         "💖 Psst… you're loved",

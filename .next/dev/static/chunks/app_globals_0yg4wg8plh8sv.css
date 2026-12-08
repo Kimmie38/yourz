@@ -512,6 +512,16 @@ h2 {
   line-height: 1.6;
 }
 
+.secret-image {
+  object-fit: cover;
+  border: 1px solid #ffffff2e;
+  border-radius: 8px;
+  width: 100%;
+  max-height: min(48vh, 360px);
+  margin-top: 16px;
+  display: block;
+}
+
 #toast {
   top: max(16px,env(safe-area-inset-top));
   z-index: 70;

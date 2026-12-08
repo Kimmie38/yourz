@@ -72,6 +72,7 @@ h2{font-family:var(--serif);font-style:italic;font-size:30px;line-height:1.2}
 @keyframes pop{from{transform:scale(.3) rotate(-8deg);opacity:0}}
 #card .em{font-size:54px}
 #card p{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.6;margin:14px 0 22px}
+.secret-image{display:block;width:100%;max-height:min(48vh,360px);object-fit:cover;border-radius:8px;margin-top:16px;border:1px solid rgba(255,255,255,.18)}
 #toast{position:fixed;top:max(16px,env(safe-area-inset-top));left:50%;transform:translate(-50%,-140%);z-index:70;padding:12px 20px;border-radius:999px;background:rgba(255,255,255,.95);color:#4a1245;font-weight:600;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:transform .5s cubic-bezier(.2,1.4,.4,1);max-width:90vw;text-align:center}
 #toast.show{transform:translate(-50%,0)}
 /* PLAYER */

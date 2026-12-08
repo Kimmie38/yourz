@@ -1,7 +1,7 @@
 # Birthday PWA (Next.js)
 
 ## Edit
-- `lib/config.js`: her name, your name, passwords, hint, gift messages, secret codes, letter, songs, photos.
+- `lib/config.js`: her name, your nicknames, passwords, hint, gift messages, secret codes, letter, songs, photos.
 - Songs go in `public/songs/` named: perfect.mp3, i-can-treat-you-better.mp3, marry-you.mp3, just-the-way-you-are.mp3
 - Photos go in `public/photos/`, then list them in `CONFIG.photos`.
 

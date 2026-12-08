@@ -218,7 +218,7 @@ export default function Birthday() {
 
           {CONFIG.photos.length > 0 && (
             <section>
-              <h2>Us, in pictures</h2>
+              <h2>You, in pictures</h2>
               <div id="gallery">
                 {CONFIG.photos.map((p, i) => (
                   <figure key={i}><img src={p.src} alt="" /><figcaption>{p.cap}</figcaption></figure>
@@ -256,6 +256,7 @@ export default function Birthday() {
       <div id="modal" className={modal ? 'show' : ''} onClick={(e) => e.target.id === 'modal' && setModal(null)}>
         <div id="card">
           <div className="em">{modal?.e}</div>
+          {modal?.img && <img className="secret-image" src={modal.img} alt="A special memory" />}
           <p>{modal?.t}</p>
           <button className="btn" onClick={() => setModal(null)}>Close</button>
         </div>
