@@ -140,7 +140,7 @@ export default function Birthday() {
     clearTimeout(toastTimer.current);
     toastTimer.current = setTimeout(() => setToast((s) => ({ ...s, show: false })), 2800);
   }, []);
-  const openModal = (e, t) => { setModal({ e, t }); burst(50); buzz(30); };
+  const openModal = (e, t, img) => { setModal({ e, t, img }); burst(50); buzz(30); };
 
   /* service worker (makes it installable + works offline after first visit) */
   useEffect(() => { if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {}); }, []);
@@ -171,7 +171,7 @@ export default function Birthday() {
   const tryCode = () => {
     const v = norm(code); if (!v) return;
     const s = CONFIG.secrets[v]; setCode('');
-    if (s) { setFound((f) => (f.includes(v) ? f : [...f, v])); openModal(s.e, s.t); }
+    if (s) { setFound((f) => (f.includes(v) ? f : [...f, v])); openModal(s.e, s.t, s.img); }
     else { setShakeCode(true); setTimeout(() => setShakeCode(false), 450); showToast('Not a secret… try again 😉'); }
   };
 

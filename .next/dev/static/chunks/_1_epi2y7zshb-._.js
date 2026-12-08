@@ -604,10 +604,11 @@ function Birthday() {
             }["Birthday.useCallback[showToast]"], 2800);
         }
     }["Birthday.useCallback[showToast]"], []);
-    const openModal = (e, t)=>{
+    const openModal = (e, t, img)=>{
         setModal({
             e,
-            t
+            t,
+            img
         });
         burst(50);
         buzz(30);
@@ -684,7 +685,7 @@ function Birthday() {
                     ...f,
                     v
                 ]);
-            openModal(s.e, s.t);
+            openModal(s.e, s.t, s.img);
         } else {
             setShakeCode(true);
             setTimeout(()=>setShakeCode(false), 450);
